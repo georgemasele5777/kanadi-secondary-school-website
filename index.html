@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kanadi Secondary School - Elimu ni Kazi. Simiyu Region, Itilima District, Chinamil Ward, Tanzania.">
+<title>Kanadi Secondary School | Elimu ni Kazi</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<div class="topbar"><span>📍 Chinamil Ward, Itilima District, Simiyu Region, Tanzania</span><span>ELIMU NI KAZI • Knowledge • Discipline • Success</span></div>
+<header><div class="navwrap">
+  <a class="brand" href="#home"><img src="assets/kanadi-logo.png" alt="Kanadi Secondary School logo" onerror="this.style.display='none'"><span><strong>KANADI</strong><small>SECONDARY SCHOOL</small></span></a>
+  <button class="menu-btn" aria-label="Open navigation menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#academics">Academics</a><a href="#facilities">Facilities</a><a href="#agriculture">Agriculture</a><a href="#news">News</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions"><button class="btn btn-outline" onclick="openModal('loginModal')">Student / Parent Login</button><button class="btn btn-gold" onclick="openModal('registerModal')">Apply Now</button></div>
+</div></header>
+
+<main id="home">
+<section class="hero"><div class="hero-inner">
+  <div class="eyebrow">Welcome to Kanadi Secondary School</div>
+  <h1>Knowledge. Discipline. <span style="color:#ffd13c">Success.</span></h1>
+  <p>Supporting learners through quality O-Level and A-Level education, practical learning, boarding facilities and a strong school community.</p>
+  <div class="hero-actions"><a class="btn btn-gold" href="#about">Explore Our School →</a><button class="btn btn-outline" onclick="openModal('registerModal')">Student Registration</button></div>
+</div></section>
+
+<div class="wrap" style="padding-top:0"><div class="stats">
+  <div class="stat"><b>O-Level</b><span>Form I – Form IV</span></div>
+  <div class="stat"><b>A-Level</b><span>Advanced Secondary Education</span></div>
+  <div class="stat"><b>Boarding</b><span>Hostel facilities</span></div>
+  <div class="stat"><b>Agriculture</b><span>Practical school farming</span></div>
+</div></div>
+
+<section class="wrap" id="about"><div class="section-head"><div><h2>About Our School</h2><p>A learning community in Chinamil, Itilima District, Simiyu Region.</p></div></div>
+<div class="split"><div class="card"><h3>Our School</h3><p>Kanadi Secondary School is committed to education, discipline, responsibility and practical skills. Our school information, programmes and announcements can be updated by authorised administrators.</p><p><b>Motto:</b> Elimu ni Kazi</p><p><b>Location:</b> Chinamil Ward, Itilima District, Simiyu Region, Tanzania.</p></div><div class="photo-card"><h3>Learning beyond the classroom</h3><p>Academic learning, boarding life, teamwork and practical school activities.</p></div></div>
+</section>
+
+<section class="wrap" id="academics"><div class="section-head"><div><h2>Academic Programmes</h2><p>O-Level subjects and A-Level combinations.</p></div></div>
+<h3 style="color:var(--navy)">O-Level Subjects</h3><div class="subjects">
+  <div class="subject">Mathematics</div><div class="subject">History</div><div class="subject">Civics</div><div class="subject">Geography</div><div class="subject">Physics</div><div class="subject">Chemistry</div><div class="subject">Biology</div><div class="subject">Agriculture</div><div class="subject">Languages</div>
+</div>
+<h3 style="color:var(--navy);margin-top:28px">A-Level Combinations</h3><div class="combos">
+  <div class="combo"><strong>PCM</strong><small>Physics • Chemistry • Mathematics</small></div>
+  <div class="combo"><strong>PCB</strong><small>Physics • Chemistry • Biology</small></div>
+  <div class="combo"><strong>HGK</strong><small>History • Geography • Kiswahili</small></div>
+  <div class="combo"><strong>HGL</strong><small>History • Geography • Language Studies</small></div>
+</div><p class="hint">Programme details should be confirmed by the school before publishing as official information.</p>
+</section>
+
+<section class="wrap" id="facilities"><div class="section-head"><div><h2>School Facilities</h2><p>Information about facilities and services available at the school.</p></div></div>
+<div class="grid">
+  <article class="card"><div class="icon">🏫</div><h3>Classrooms</h3><p>Learning spaces for O-Level and A-Level students.</p></article>
+  <article class="card"><div class="icon">🛏️</div><h3>Hostels</h3><p>Boarding information and hostel application enquiries.</p></article>
+  <article class="card"><div class="icon">🍽️</div><h3>Dining & Meals</h3><p>Food payment information and payment history through the student or parent portal.</p></article>
+  <article class="card"><div class="icon">🔬</div><h3>Laboratories</h3><p>Practical learning support for science subjects.</p></article>
+  <article class="card"><div class="icon">📚</div><h3>Library</h3><p>Learning and reading resources.</p></article>
+  <article class="card"><div class="icon">⚽</div><h3>Sports</h3><p>Physical education and student activities.</p></article>
+</div></section>
+
+<section class="wrap" id="agriculture"><div class="section-head"><div><h2>Agriculture & School Farms</h2><p>Practical learning through participation in school farming activities.</p></div></div>
+<div class="split"><div class="photo-card"><h3>Learning by doing</h3><p>Students and teachers take part in agricultural activities as part of practical school life.</p></div><div class="card"><h3>School Farm Updates</h3><p>Authorised staff can publish crop types, farm activities, project updates, participating groups and photographs.</p><p class="hint">Crop names and production figures will be added after confirmation by the school.</p><button class="btn btn-outline" onclick="openModal('loginModal')">Staff Login</button></div></div>
+</section>
+
+<section class="wrap portal-band" id="portals"><div class="section-head"><div><h2>Online School Services</h2><p>Convenient access for students, parents and authorised staff.</p></div></div>
+<div class="grid">
+  <article class="card"><div class="icon">📝</div><h3>Student Registration</h3><p>Submit an application for admission online.</p><button class="btn btn-gold" onclick="openModal('registerModal')">Start Registration</button></article>
+  <article class="card"><div class="icon">💳</div><h3>Food Payments</h3><p>View meal charges and payment instructions. Online payment integration is a later secure setup step.</p><button class="btn btn-outline" onclick="openModal('loginModal')">Open Portal</button></article>
+  <article class="card"><div class="icon">🛏️</div><h3>Hostel Applications</h3><p>Submit a request for boarding accommodation.</p><button class="btn btn-outline" onclick="openModal('registerModal')">Apply for Hostel</button></article>
+</div></section>
+
+<section class="wrap" id="news"><div class="section-head"><div><h2>News & Announcements</h2><p>School updates will appear here when published by the administrator.</p></div></div><div class="card"><h3>Stay connected with Kanadi Secondary School</h3><p>Important dates, announcements, events and school notices can be managed from the administration dashboard.</p></div></section>
+</main>
+
+<footer id="contact"><div class="footer-inner">
+  <div><img src="assets/kanadi-logo.png" alt="Kanadi Secondary School logo" style="width:105px;height:105px;object-fit:contain;background:#fff;border-radius:12px" onerror="this.style.display='none'"><h3>KANADI SECONDARY SCHOOL</h3><p>Elimu ni Kazi • Knowledge • Discipline • Success</p></div>
+  <div><h3>Quick Links</h3><a href="#about">About Us</a><a href="#academics">Academics</a><a href="#facilities">Facilities & Hostel</a><a href="#agriculture">Agriculture</a><a href="#portals">Online Services</a></div>
+  <div><h3>Contact & Location</h3><p>Chinamil Ward, Itilima District,<br>Simiyu Region, Tanzania.</p><p>Official phone and email details will be added after confirmation.</p></div>
+</div></footer>
+
+<div class="modal" id="registerModal"><div class="modal-box"><button class="close" onclick="closeModal('registerModal')">×</button><h2 style="color:var(--navy)">Student Application Form</h2><p class="hint">Complete the details below. This prototype stores submissions only in this browser for demonstration.</p>
+<form id="studentForm" class="form-grid">
+  <div class="field"><label>Student full name *</label><input name="name" required></div>
+  <div class="field"><label>Date of birth *</label><input name="dob" type="date" required></div>
+  <div class="field"><label>Gender *</label><select name="gender" required><option value="">Select</option><option>Female</option><option>Male</option></select></div>
+  <div class="field"><label>Class applying for *</label><select name="level" required><option value="">Select class</option><option>Form I</option><option>Form II</option><option>Form III</option><option>Form IV</option><option>Form V</option><option>Form VI</option></select></div>
+  <div class="field"><label>Previous school</label><input name="previousSchool"></div>
+  <div class="field"><label>Parent / guardian name *</label><input name="guardian" required></div>
+  <div class="field"><label>Parent / guardian phone *</label><input name="phone" type="tel" required></div>
+  <div class="field"><label>Boarding preference</label><select name="boarding"><option>Day scholar</option><option>Hostel applicant</option></select></div>
+  <div class="field"><label>A-Level combination (if applicable)</label><select name="combination"><option value="">Not applicable</option><option>PCM</option><option>PCB</option><option>HGK</option><option>HGL</option></select></div>
+  <div class="field full"><label>Additional information</label><textarea name="notes" rows="3"></textarea></div>
+  <div class="field full"><button class="btn btn-gold" type="submit">Submit Application</button></div>
+</form><div id="registerMessage"></div></div></div>
+
+<div class="modal" id="loginModal"><div class="modal-box" style="max-width:430px"><button class="close" onclick="closeModal('loginModal')">×</button><h2 style="color:var(--navy)">Portal Login</h2><p class="hint">Demo access only. Production login must use secure server-side authentication.</p><form id="loginForm"><div class="field"><label>Username</label><input required name="username"></div><div class="field" style="margin-top:12px"><label>Password</label><input required name="password" type="password"></div><button class="btn btn-blue" style="width:100%;margin-top:16px">Continue</button></form><div id="loginMessage"></div><div class="notice">Admin demo: username <b>admin</b>, password <b>demo123</b>. Change/remove these demo credentials before any deployment.</div></div></div>
+
+<div class="modal" id="adminModal"><div class="modal-box"><button class="close" onclick="closeModal('adminModal')">×</button><h2 style="color:var(--navy)">Administration Dashboard</h2><p class="hint">Local prototype dashboard — not a secure live administration system.</p>
+<div class="admin-layout"><div class="admin-menu"><button onclick="showAdmin('applications')">📋 Applications</button><button onclick="showAdmin('content')">📰 Website Content</button><button onclick="showAdmin('payments')">💳 Food Payments</button><button onclick="showAdmin('settings')">⚙️ Settings</button></div><div class="admin-content" id="adminContent"><h3>Welcome, Administrator</h3><p>Select a management area.</p></div></div>
+</div></div>
+<script src="js/script.js" defer></script>
+</body></html>
